@@ -1,13 +1,21 @@
 [
   {
     "hostname": "DON CLAN IGI2",
-    "mapname": "Factory 2026",
-    "players_count": "0/32",
-    "timeleft": "07:29",
+    "mapname": "Sandstorm",
+    "players_count": "1/32",
+    "timeleft": "00:56",
     "score_igi": "0",
     "score_con": "2",
     "team_igi_players": [],
-    "team_con_players": [],
+    "team_con_players": [
+      {
+        "name": "Sinbaad45",
+        "frags": "0",
+        "deaths": "0",
+        "ping": "53",
+        "team": "1"
+      }
+    ],
     "status": "Online"
   }
 ]
